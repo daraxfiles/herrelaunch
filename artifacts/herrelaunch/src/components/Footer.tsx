@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "wouter";
 import { Mail, Globe } from "lucide-react";
-import logoImg from "@/assets/logo.png";
+import logoImg from "@/assets/logo.webp";
 
 const footerLinks = [
   { href: "/about", label: "About Us" },
