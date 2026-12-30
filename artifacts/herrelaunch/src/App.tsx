@@ -9,6 +9,7 @@ import Home from "@/pages/home";
 import About from "@/pages/about";
 import Programs from "@/pages/programs";
 import Approach from "@/pages/approach";
+import KnowYourRoots from "@/pages/know-your-roots";
 import GetInvolved from "@/pages/get-involved";
 import Contact from "@/pages/contact";
 import { Nav } from "@/components/Nav";
@@ -34,6 +35,7 @@ function Router() {
             <Route path="/about" component={About} />
             <Route path="/programs" component={Programs} />
             <Route path="/approach" component={Approach} />
+            <Route path="/know-your-roots" component={KnowYourRoots} />
             <Route path="/get-involved" component={GetInvolved} />
             <Route path="/contact" component={Contact} />
             <Route component={NotFound} />

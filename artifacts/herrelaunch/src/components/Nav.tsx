@@ -7,6 +7,7 @@ const navLinks = [
   { href: "/about", label: "About Us" },
   { href: "/programs", label: "Programs" },
   { href: "/approach", label: "Our Approach" },
+  { href: "/know-your-roots", label: "Know Your Roots" },
   { href: "/get-involved", label: "Get Involved" },
   { href: "/contact", label: "Contact Us" },
 ];
