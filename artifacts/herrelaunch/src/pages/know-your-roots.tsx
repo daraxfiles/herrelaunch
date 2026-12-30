@@ -6,7 +6,7 @@ import { PageTransition, fadeInUp, staggerContainer } from "@/components/PageTra
 import bannerImg from "@/assets/know-your-roots-banner.jpg";
 import logoImg from "@/assets/know-your-roots-logo.webp";
 
-const SKOOL_URL = "https://www.skool.com/know-your-roots-academy-5828";
+const SKOOL_URL = "https://www.skool.com/know-your-roots-academy-5828/about";
 
 const goldButton =
   "border-transparent bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-full px-8 py-4 text-base h-auto";
